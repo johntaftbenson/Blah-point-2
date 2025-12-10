@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>How to Talk to Girls (Respectfully & Confidently)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card-bg: #ffffff;
+      --accent: #5c6bf2;
+      --accent-soft: rgba(92, 107, 242, 0.1);
+      --text-main: #1f2933;
+      --text-soft: #6b7280;
+      --border-soft: #e5e7eb;
+      --success: #10b981;
+      --warning: #f59e0b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #eef2ff, #f9fafb 50%, #eef2ff 100%);
+      color: var(--text-main);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 24px 12px;
+    }
+
+    .page {
+      background: var(--card-bg);
+      width: 100%;
+      max-width: 960px;
+      border-radius: 24px;
+      box-shadow:
+        0 20px 40px rgba(15, 23, 42, 0.08),
+        0 0 0 1px rgba(148, 163, 184, 0.3);
+      padding: 32px 20px 40px;
+    }
+
+    @media (min-width: 768px) {
+      .page {
+        padding: 40px 48px 48px;
+      }
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    header h1 {
+      font-size: clamp(1.9rem, 3vw, 2.4rem);
+      margin-bottom: 8px;
+      letter-spacing: 0.03em;
+    }
+
+    header p {
+      font-size: 0.98rem;
+      color: var(--text-soft);
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .pill span.icon {
+      font-size: 0.9rem;
+    }
+
+    main {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    section {
+      border-radius: 18px;
+      border: 1px solid var(--border-soft);
+      padding: 20px 16px 22px;
+      background: #ffffff;
+    }
+
+    @media (min-width: 768px) {
+      section {
+        padding: 24px 24px 28px;
+      }
+    }
+
+    section h2 {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    section p.lead {
+      font-size: 0.9rem;
+      color: var(--text-soft);
+      max-width: 620px;
+      margin: 0 auto 16px;
+    }
+
+    .tags {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .tag {
+      border-radius: 999px;
+      border: 1px dashed rgba(148, 163, 184, 0.7);
+      padding: 3px 10px;
+      font-size: 0.7rem;
+      color: var(--text-soft);
+    }
+
+    .list {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      list-style: none;
+      margin-top: 8px;
+    }
+
+    .list li {
+      max-width: 620px;
+    }
+
+    .list strong {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* Diagram: Mindset Triangle */
+    .diagram-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-soft);
+      margin-bottom: 10px;
+    }
+
+    .triangle-diagram {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .triangle-node {
+      border-radius: 16px;
+      padding: 14px 10px;
+      border: 1px solid var(--border-soft);
+      background: var(--accent-soft);
+      position: relative;
+      font-size: 0.8rem;
+    }
+
+    .triangle-node h3 {
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    .triangle-node p {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    .triangle-node::after {
+      content: "↔";
+      position: absolute;
+      top: 50%;
+      right: -10px;
+      transform: translateY(-50%);
+      font-size: 0.9rem;
+      color: rgba(148, 163, 184, 0.8);
+    }
+
+    .triangle-node:last-child::after {
+      content: "";
+    }
+
+    @media (max-width: 640px) {
+      .triangle-diagram {
+        grid-template-columns: 1fr;
+      }
+      .triangle-node::after {
+        display: none;
+      }
+    }
+
+    /* Diagram: Conversation Flow Map */
+    .flow-diagram {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .flow-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .flow-box {
+      min-width: 150px;
+      max-width: 210px;
+      padding: 10px 10px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: #f9fafb;
+      font-size: 0.8rem;
+    }
+
+    .flow-box h3 {
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    .flow-box p {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    .arrow {
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    /* Diagram: Green / Yellow / Red Signals */
+    .signals-diagram {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .signal {
+      border-radius: 16px;
+      padding: 10px 10px 12px;
+      border: 1px solid var(--border-soft);
+      background: #f9fafb;
+      font-size: 0.8rem;
+    }
+
+    .signal h3 {
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .signal span.dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      display: inline-block;
+    }
+
+    .signal.green span.dot {
+      background: var(--success);
+    }
+
+    .signal.yellow span.dot {
+      background: var(--warning);
+    }
+
+    .signal.red span.dot {
+      background: #ef4444;
+    }
+
+    .signal p {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    @media (max-width: 720px) {
+      .signals-diagram {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* 2-column grid for small sections */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .mini-card {
+      border-radius: 12px;
+      border: 1px dashed rgba(148, 163, 184, 0.7);
+      padding: 10px 10px 12px;
+      font-size: 0.8rem;
+      background: #f9fafb;
+    }
+
+    .mini-card h3 {
+      font-size: 0.88rem;
+      margin-bottom: 4px;
+    }
+
+    .mini-card p {
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    @media (max-width: 640px) {
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--text-soft);
+    }
+
+    footer span {
+      display: block;
+      margin-top: 4px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="pill">
+        <span class="icon">💬</span>
+        <span>How to Talk to Girls</span>
+      </div>
+      <h1>Confident, Respectful Conversation 101</h1>
+      <p>
+        This mini-guide is about talking to girls as real people &mdash; with kindness, curiosity,
+        and respect. No cheesy lines, no pressure, just good human conversation.
+      </p>
+    </header>
+
+    <main>
+      <!-- Section 1: Mindset -->
+      <section id="mindset">
+        <h2>1. Get Your Mindset Right</h2>
+        <p class="lead">
+          Before words even come out of your mouth, your attitude matters. Aim to make her feel
+          comfortable, not impressed or pressured.
+        </p>
+        <div class="tags">
+          <div class="tag">Respect</div>
+          <div class="tag">Kindness</div>
+          <div class="tag">Curiosity</div>
+          <div class="tag">Zero Pressure</div>
+        </div>
+
+        <div class="diagram-title">Mindset Triangle</div>
+        <div class="triangle-diagram">
+          <div class="triangle-node">
+            <h3>Respect</h3>
+            <p>She is a person, not a project. Her comfort &amp; boundaries come first.</p>
+          </div>
+          <div class="triangle-node">
+            <h3>Curiosity</h3>
+            <p>Be genuinely interested in her thoughts, not just her looks.</p>
+          </div>
+          <div class="triangle-node">
+            <h3>Equality</h3>
+            <p>Talk <em>with</em> her, not <em>at</em> her. It's a two-way conversation.</p>
+          </div>
+        </div>
+
+        <ul class="list">
+          <li><strong>Helpful belief:</strong> “My goal is a good interaction, not a perfect performance.”</li>
+          <li><strong>Check-in question:</strong> “Am I making this comfortable and easy for both of us?”</li>
+        </ul>
+      </section>
+
+      <!-- Section 2: Starting the Conversation -->
+      <section id="starting">
+        <h2>2. Starting the Conversation</h2>
+        <p class="lead">
+          Simple, honest openers beat complicated pickup lines every time. Use what’s around you.
+        </p>
+
+        <div class="diagram-title">Conversation Flow Map (Visual)</div>
+        <div class="flow-diagram">
+          <div class="flow-row">
+            <div class="flow-box">
+              <h3>Step 1: Opener</h3>
+              <p>
+                Say hi + use context.<br />
+                “Hey, I like your headphones. What are you listening to?”
+              </p>
+            </div>
+            <div class="arrow">➜</div>
+            <div class="flow-box">
+              <h3>Step 2: Small Talk</h3>
+              <p>
+                Keep it light: class, event, music, hobbies.<br />
+                Ask simple, open questions.
+              </p>
+            </div>
+            <div class="arrow">➜</div>
+            <div class="flow-box">
+              <h3>Step 3: Connection</h3>
+              <p>
+                Find common ground: “Same here”, “I’ve always wanted to try that.”
+              </p>
+            </div>
+          </div>
+          <div class="flow-row">
+            <div class="arrow">⬇</div>
+          </div>
+          <div class="flow-row">
+            <div class="flow-box">
+              <h3>Step 4: Exit or Continue</h3>
+              <p>
+                If it’s going well, keep talking or ask for contact.<br />
+                If not, politely end: “Nice talking to you, enjoy your day!”
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <ul class="list">
+          <li><strong>Good opener formula:</strong> “Hi” + small observation + simple question.</li>
+          <li>Example: “Hey, this line is taking forever. Have you been here before?”</li>
+        </ul>
+      </section>
+
+      <!-- Section 3: Keeping the Conversation Going -->
+      <section id="keeping">
+        <h2>3. Keeping It Going (Without Being Awkward)</h2>
+        <p class="lead">
+          Great conversation is mostly listening well and responding to what she says.
+        </p>
+
+        <div class="two-col">
+          <div class="mini-card">
+            <h3>Use the &ldquo;TAP&rdquo; Method</h3>
+            <p><strong>T</strong> = Tell something about yourself.</p>
+            <p><strong>A</strong> = Ask a light follow-up question.</p>
+            <p><strong>P</strong> = Pause and actually listen to the answer.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Simple Topics</h3>
+            <p>School / work, hobbies, music, movies, sports, places she wants to visit, funny stories.</p>
+          </div>
+        </div>
+
+        <ul class="list">
+          <li><strong>Example:</strong> “I just started getting into hiking. Do you have a favorite trail?”</li>
+          <li>Listen, react, and add something: “That sounds awesome, I get why you like it.”</li>
+        </ul>
+      </section>
+
+      <!-- Section 4: Reading Signals & Boundaries -->
+      <section id="signals">
+        <h2>4. Reading Signals & Respecting Boundaries</h2>
+        <p class="lead">
+          A huge part of talking to anyone is noticing how they seem to feel. If she’s uncomfortable or
+          not interested, back off kindly. That’s maturity.
+        </p>
+
+        <div class="diagram-title">Signal Lights Diagram</div>
+        <div class="signals-diagram">
+          <div class="signal green">
+            <h3><span class="dot"></span> Green: Keep Going</h3>
+            <p>
+              She asks questions back, smiles, faces you, doesn’t seem in a rush. Conversation feels
+              natural and balanced.
+            </p>
+          </div>
+          <div class="signal yellow">
+            <h3><span class="dot"></span> Yellow: Gently Slow Down</h3>
+            <p>
+              Short answers, looking around, checking phone, nervous laughs. Change topic, give space,
+              or politely wrap up.
+            </p>
+          </div>
+          <div class="signal red">
+            <h3><span class="dot"></span> Red: Stop &amp; Respect</h3>
+            <p>
+              She says she has to go, doesn’t answer, seems annoyed, or clearly disinterested. Say “No
+              worries, nice talking!” and leave it there.
+            </p>
+          </div>
+        </div>
+
+        <ul class="list">
+          <li><strong>Golden rule:</strong> If you’re not sure she’s comfortable, act as if you need to be gentler and give more space.</li>
+        </ul>
+      </section>
+
+      <!-- Section 5: Asking to Stay in Touch -->
+      <section id="contact">
+        <h2>5. Asking to Stay in Touch (If It Feels Right)</h2>
+        <p class="lead">
+          If the conversation goes well, you can ask for her number or social media &mdash; but it
+          should always feel like an invitation, never pressure.
+        </p>
+
+        <div class="two-col">
+          <div class="mini-card">
+            <h3>Soft, Respectful Ask</h3>
+            <p>
+              “Hey, I’ve really enjoyed talking to you. Would you be cool if we stayed in touch on
+              Instagram?”
+            </p>
+          </div>
+          <div class="mini-card">
+            <h3>If She Says No</h3>
+            <p>
+              “Totally fine, thanks for chatting!”<br />
+              Be kind, don’t argue, and move on. That’s attractive and respectful.
+            </p>
+          </div>
+        </div>
+
+        <ul class="list">
+          <li><strong>Remember:</strong> A “no” is not an attack on you; it just means this connection isn’t
+            happening right now.</li>
+        </ul>
+      </section>
+
+      <!-- Section 6: Practice Diagram -->
+      <section id="practice">
+        <h2>6. Practice Plan Diagram</h2>
+        <p class="lead">
+          Like any skill, talking to girls gets easier with practice &mdash; especially low-pressure,
+          everyday practice.
+        </p>
+
+        <div class="diagram-title">3-Step Practice Loop</div>
+        <div class="flow-diagram">
+          <div class="flow-row">
+            <div class="flow-box">
+              <h3>1. Tiny Interaction</h3>
+              <p>
+                Say hi, ask one small question (to anyone: barista, classmate, cashier).
+              </p>
+            </div>
+            <div class="arrow">➜</div>
+            <div class="flow-box">
+              <h3>2. Reflect</h3>
+              <p>
+                What felt good? What felt awkward? No judging, just noticing.
+              </p>
+            </div>
+            <div class="arrow">➜</div>
+            <div class="flow-box">
+              <h3>3. Adjust</h3>
+              <p>
+                Next time: speak a bit slower, smile more, or ask a clearer question.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <ul class="list">
+          <li><strong>Goal:</strong> Get comfortable talking to people in general, not just girls you like.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div>Be kind. Be honest. Treat every girl as a whole human being, not a “challenge.”</div>
+      <span>Real confidence = respect + practice.</span>
+    </footer>
+  </div>
+</body>
+</html>
+
+<br>
+<div class='tableauPlaceholder' id='viz1765406165789' style='position: relative'><noscript><a href='#'><img alt='PlayerViz ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Jo&#47;JordanCareerScoring&#47;PlayerViz&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='JordanCareerScoring&#47;PlayerViz' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Jo&#47;JordanCareerScoring&#47;PlayerViz&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='_gl=1*1m07egm*_ga*MzA1OTk3NTUwLjE3NjIyMTIwMDg.*_ga_8YLN0SNXVS*czE3NjU0MDYwOTMkbzIkZzEkdDE3NjU0MDYxMTgkajM5JGwwJGgw*_gcl_au*MjAxNTgwMTYwOS4xNzYyMjEyMDA4' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1765406165789');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='1600px';vizElement.style.height='1417px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+<br>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/gHdnKXqhZWs?si=O3Sk7EvNah8QpRot" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
